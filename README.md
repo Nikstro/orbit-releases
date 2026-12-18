@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="https://github.com/Nikstro/orbit-releases/releases/latest"><img src="https://img.shields.io/github/v/release/Nikstro/orbit-releases?label=latest&color=2670eb" alt="Latest release"></a>
-  <img src="https://img.shields.io/badge/platform-Windows%2010%20%7C%2011%20(x64)-informational" alt="Platform">
+  <img src="https://img.shields.io/badge/platform-Windows%2011%20%7C%2010%20(64--bit)-informational" alt="Platform">
   <img src="https://img.shields.io/badge/updates-signed%20%26%20automatic-success" alt="Signed automatic updates">
   <a href="https://github.com/Nikstro/orbit-releases/releases"><img src="https://img.shields.io/github/downloads/Nikstro/orbit-releases/total?color=555" alt="Downloads"></a>
 </p>
@@ -33,6 +33,9 @@ Everything stays on your PC.
 | 🧑‍🚀 **Profiles** | One profile per AI account, each opening its own desktop window and sign-in. Run several accounts at once. |
 | 🗂️ **Projects in three steps** | Name it, pick where the files come from, then choose optional connections. You can always go back a step. |
 | 🕸️ **Note graph** | See how your notes link together. Nodes never overlap, and **Graph distance** in the graph settings controls the spacing. |
+| 🪐 **Orbit mode** | Turn your graph into a solar system: folders circle the centre like planets, with their files as moons. |
+| 🛡️ **Safe sync** | Files synced from other PCs are checked one by one. Disguised programs and risky files are held for review before they reach your project. |
+| 🌍 **5 languages** | English, Deutsch, Español, Русский and Português. |
 | ✍️ **Rich writing** | Bold, italic, underline, fonts, sizes, headings, lists, tables, images with drag handles, and a built-in drawing pad. |
 | 🎮 **Roblox places** | Link experiences and subplaces by ID or URL, give them your own names and icons, and open them in Studio in one click. |
 | 🏷️ **Tags & collections** | Coloured tags you can create, edit and delete. Filter every file by tag, multi-select and bulk-remove. |
@@ -61,8 +64,9 @@ Everything stays on your PC.
    Orbit isn't code-signed with a paid certificate yet, but every update it downloads is signature-checked.
 5. Enter your name, pick your first AI profile, and you're set.
 
-**Requirements:** Windows 10 or 11 (64-bit) and the Microsoft Edge WebView2 Runtime
-(already built into Windows 11; [get it here](https://developer.microsoft.com/microsoft-edge/webview2/) for Windows 10).
+**Works on:** Windows 11 and Windows 10, 64-bit (also Windows 11 on ARM through Windows' built-in x64 emulation).
+Nothing else to install on Windows 11. On Windows 10, Orbit needs the free Microsoft Edge WebView2 Runtime.
+Most PCs already have it, and if yours doesn't, Orbit tells you and opens the [download page](https://developer.microsoft.com/microsoft-edge/webview2/).
 
 ## 🔄 Updates
 
