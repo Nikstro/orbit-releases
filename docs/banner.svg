@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1530"/>
+      <stop offset="1" stop-color="#1d4fd8"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.78" cy="0.35" r="0.6">
+      <stop offset="0" stop-color="#7aa7ff" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#7aa7ff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1280" height="320" rx="24" fill="url(#bg)"/>
+  <rect width="1280" height="320" rx="24" fill="url(#glow)"/>
+  <g fill="none" stroke="#ffffff" stroke-opacity="0.18">
+    <ellipse cx="1010" cy="160" rx="210" ry="70" transform="rotate(-18 1010 160)"/>
+    <ellipse cx="1010" cy="160" rx="140" ry="46" transform="rotate(-18 1010 160)"/>
+  </g>
+  <circle cx="1010" cy="160" r="34" fill="#ffffff"/>
+  <circle cx="1010" cy="160" r="34" fill="#2670eb" fill-opacity="0.25"/>
+  <circle cx="1205" cy="104" r="9" fill="#9cc0ff"/>
+  <circle cx="884" cy="220" r="6" fill="#ffffff" fill-opacity="0.8"/>
+  <text x="80" y="150" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="88" font-weight="700" fill="#ffffff">Orbit</text>
+  <text x="84" y="205" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="28" fill="#dbe6ff">Your AI profiles, notes and Roblox projects in one desktop app.</text>
+  <text x="84" y="250" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="20" fill="#a9bdf0">Windows · Local-first · Signed automatic updates</text>
+</svg>
