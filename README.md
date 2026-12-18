@@ -1,111 +1,170 @@
 <p align="center">
-  <img src="docs/banner.svg" alt="Orbit — your AI profiles, notes and Roblox projects in one desktop app" width="100%">
+  <img src="docs/banner.svg" alt="Orbit: every AI account you use, side by side" width="100%">
 </p>
 
 <p align="center">
-  <a href="https://github.com/Nikstro/orbit-releases/releases/latest/download/Orbit-Windows.zip">
-    <img src="https://img.shields.io/badge/Download_for_Windows-2670EB?style=for-the-badge&logo=windows11&logoColor=white" alt="Download Orbit for Windows" height="48">
-  </a>
+  <a href="https://github.com/Nikstro/orbit-releases/releases/latest/download/Orbit-Windows.zip"><b>Download for Windows</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/Nikstro/orbit-releases/releases">Release notes</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/Nikstro/orbit-releases/issues/new">Report a problem</a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Nikstro/orbit-releases/releases/latest"><img src="https://img.shields.io/github/v/release/Nikstro/orbit-releases?label=latest&color=2670eb" alt="Latest release"></a>
-  <img src="https://img.shields.io/badge/platform-Windows%2011%20%7C%2010%20(64--bit)-informational" alt="Platform">
-  <img src="https://img.shields.io/badge/updates-signed%20%26%20automatic-success" alt="Signed automatic updates">
-  <a href="https://github.com/Nikstro/orbit-releases/releases"><img src="https://img.shields.io/github/downloads/Nikstro/orbit-releases/total?color=555" alt="Downloads"></a>
+  <a href="https://github.com/Nikstro/orbit-releases/releases/latest"><img src="https://img.shields.io/github/v/release/Nikstro/orbit-releases?label=release&color=2670eb&style=flat-square" alt="Latest release"></a>
+  <img src="https://img.shields.io/badge/Windows-11%20%7C%2010-2670eb?style=flat-square" alt="Windows 11 and 10">
+  <img src="https://img.shields.io/badge/updates-signed-2670eb?style=flat-square" alt="Signed updates">
 </p>
 
----
+<br>
 
-**Orbit** is a local-first desktop workspace for people who build with AI. Keep separate
-ChatGPT, Claude and Gemini profiles side by side, organise your project notes in a
-linked graph, and keep your Roblox places, playtests and scripts in one place.
-Everything stays on your PC.
+Orbit lets you keep several AI accounts on one PC and use them at the same time.
+Each account becomes a **profile**. A profile opens the real ChatGPT, Claude or Gemini
+desktop app in its own window, with its own sign-in, so a work account, a personal account
+and a client account can all be open side by side. No switching, no signing out.
 
 <p align="center">
-  <img src="docs/screenshots/overview.png" alt="Project overview with tasks and activity" width="88%">
+  <img src="docs/screenshots/accounts.png" alt="Four AI profiles with their plans, limits and costs" width="92%">
 </p>
 
-## ✨ Highlights
-
-| | |
-|---|---|
-| 🧑‍🚀 **Profiles** | One profile per AI account, each opening its own desktop window and sign-in. Run several accounts at once. |
-| 🗂️ **Projects in three steps** | Name it, pick where the files come from, then choose optional connections. You can always go back a step. |
-| 🕸️ **Note graph** | See how your notes link together. Nodes never overlap, and **Graph distance** in the graph settings controls the spacing. |
-| 🪐 **Orbit mode** | Turn your graph into a solar system: folders circle the centre like planets, with their files as moons. |
-| 🛡️ **Safe sync** | Files synced from other PCs are checked one by one. Disguised programs and risky files are held for review before they reach your project. |
-| 🌍 **5 languages** | English, Deutsch, Español, Русский and Português. |
-| ✍️ **Rich writing** | Bold, italic, underline, fonts, sizes, headings, lists, tables, images with drag handles, and a built-in drawing pad. |
-| 🎮 **Roblox places** | Link experiences and subplaces by ID or URL, give them your own names and icons, and open them in Studio in one click. |
-| 🏷️ **Tags & collections** | Coloured tags you can create, edit and delete. Filter every file by tag, multi-select and bulk-remove. |
-| 📥 **Project inbox** | Quick notes in nested folders, AI handoff briefs, and an import queue where you can review large files before accepting them. |
-| 🔄 **Signed updates** | Orbit checks this repository for new releases and installs only updates signed with the Orbit release key. |
-
-## 📸 Screenshots
+## What it does
 
 <table>
   <tr>
-    <td width="50%"><img src="docs/screenshots/profiles.png" alt="Profiles"><p align="center"><b>Profiles</b>: one card per AI account</p></td>
-    <td width="50%"><img src="docs/screenshots/new-project.png" alt="New project wizard"><p align="center"><b>New project</b>: a short three-step wizard</p></td>
+    <td width="56" valign="top"><img src="docs/icons/accounts.svg" width="48" alt=""></td>
+    <td valign="top">
+      <b>Several accounts of the same AI</b><br>
+      Two Claude accounts, three ChatGPT accounts, any mix. Each profile has its own app
+      data, so chats, sessions and settings never mix. One profile per app can use your
+      normal install if you want to keep its existing history.
+    </td>
   </tr>
   <tr>
-    <td width="50%"><img src="docs/screenshots/graph.png" alt="Graph"><p align="center"><b>Graph</b>: linked notes, no overlaps</p></td>
-    <td width="50%"><img src="docs/screenshots/roblox.png" alt="Roblox places"><p align="center"><b>Experiences</b>: Roblox places with custom names</p></td>
+    <td valign="top"><img src="docs/icons/usage.svg" width="48" alt=""></td>
+    <td valign="top">
+      <b>Limits and costs at a glance</b><br>
+      See each account's 5-hour and weekly usage, when it resets, what the plan costs and
+      when it renews. Orbit reads the limits from the Claude desktop app and from Codex by itself;
+      for other accounts you can type them in.
+    </td>
+  </tr>
+  <tr>
+    <td valign="top"><img src="docs/icons/team.svg" width="48" alt=""></td>
+    <td valign="top">
+      <b>Shared accounts, fair usage</b><br>
+      When a team shares one AI account, Orbit shows how much of the weekly limit each
+      person used. Usage that can't be traced to anyone is shown as unknown rather than guessed.
+    </td>
+  </tr>
+  <tr>
+    <td valign="top"><img src="docs/icons/projects.svg" width="48" alt=""></td>
+    <td valign="top">
+      <b>Projects and notes</b> <sub>optional</sub><br>
+      A folder per project with linked notes, a graph view, a task board, a timeline and
+      version history. Turn it off if all you want is the accounts.
+    </td>
+  </tr>
+  <tr>
+    <td valign="top"><img src="docs/icons/roblox.svg" width="48" alt=""></td>
+    <td valign="top">
+      <b>Roblox development</b> <sub>optional</sub><br>
+      Link experiences and places to a project, give them your own names, and open them in
+      Roblox Studio with one click.
+    </td>
   </tr>
 </table>
 
-## 🚀 Install
+Orbit asks what you plan to use it for the first time you open it, and only shows those
+parts. You can change this at any time in **App settings**.
 
-1. **[Download Orbit-Windows.zip](https://github.com/Nikstro/orbit-releases/releases/latest/download/Orbit-Windows.zip)**
-2. Right-click the zip → **Extract All…** into a folder of your choice, for example `Documents\Orbit`.
-3. Open the folder and double-click **`Orbit.exe`**.
-4. If Windows SmartScreen says *"Windows protected your PC"*, click **More info → Run anyway**.
-   Orbit isn't code-signed with a paid certificate yet, but every update it downloads is signature-checked.
-5. Enter your name, pick your first AI profile, and you're set.
+## Team usage
 
-**Works on:** Windows 11 and Windows 10, 64-bit (also Windows 11 on ARM through Windows' built-in x64 emulation).
-Nothing else to install on Windows 11. On Windows 10, Orbit needs the free Microsoft Edge WebView2 Runtime.
-Most PCs already have it, and if yours doesn't, Orbit tells you and opens the [download page](https://developer.microsoft.com/microsoft-edge/webview2/).
+AI providers only report one total per account. Orbit works out each person's share by
+recording how much the weekly limit went up while they had that account open. Everyone
+syncs the same project folder (OneDrive, Dropbox, Syncthing or similar) and turns on Team.
+Nothing goes through a server, and each person can stop sharing their usage at any time.
 
-## 🔄 Updates
+<p align="center">
+  <img src="docs/screenshots/team.jpg" alt="Team page showing how much of a shared Claude account each person used" width="88%">
+</p>
 
-You only download Orbit once. It checks for a new release on startup and every six hours,
-then installs verified updates automatically while you're on the Profiles screen.
-To control this, open **Settings → Updates**, where you can also press **Check now** or switch to *Local only*.
+## Graph
 
-Updates only replace program files. Your projects, notes, profiles and sign-ins are never
-touched, and the previous build is kept in `app\previous-builds`.
+Notes that link to each other are drawn as a map. The *Universe* style has an optional
+orbit mode in the advanced settings, where folders circle the centre with their files around them.
 
-## 🔒 Privacy
+<p align="center">
+  <img src="docs/screenshots/graph.jpg" alt="Project graph in orbit mode" width="88%">
+</p>
 
-- Your projects and notes are stored locally on your PC.
-- Orbit doesn't send your documents or prompts to any AI provider. Profiles simply open each provider's own app or site.
-- Roblox lookups use public Roblox information only. Nothing is published to Roblox.
-- This repository contains **only release files**. It holds no source workspace, projects, accounts or keys.
+## Install
 
-## ❓ FAQ
+1. [Download **Orbit-Windows.zip**](https://github.com/Nikstro/orbit-releases/releases/latest/download/Orbit-Windows.zip).
+2. Right-click the zip, choose **Extract All**, and pick a folder such as `Documents\Orbit`.
+3. Open the folder and run **Orbit.exe**.
+4. If SmartScreen shows *Windows protected your PC*, choose **More info**, then **Run anyway**.
+   The program file isn't signed with a paid certificate yet; every update it installs is signature-checked.
+
+**Requirements:** Windows 11 or Windows 10, 64-bit. Windows 11 on ARM works through
+x64 emulation. Windows 10 needs the Microsoft Edge WebView2 Runtime, which most PCs
+already have; Orbit links to it if it's missing.
+
+## Updates
+
+You download Orbit once. It checks this repository on startup and every six hours and
+installs an update only if it carries a valid Orbit signature. Updates replace program
+files only. Profiles, sign-ins, projects and notes are never touched, and the previous
+build is kept in `app\previous-builds`. You can turn automatic updates off in **App settings**.
+
+## Privacy
+
+<table>
+  <tr>
+    <td width="56" valign="top"><img src="docs/icons/privacy.svg" width="48" alt=""></td>
+    <td valign="top">
+      Everything is stored on your PC in <code>%LOCALAPPDATA%\OrbitDesk</code>. Orbit doesn't
+      send your prompts, chats or documents anywhere; a profile simply opens the provider's
+      own app or website. There are no analytics. Files that arrive through sync are checked
+      one by one, and anything that looks like a disguised program is held for you to review.
+    </td>
+  </tr>
+  <tr>
+    <td valign="top"><img src="docs/icons/languages.svg" width="48" alt=""></td>
+    <td valign="top">
+      Available in English, Deutsch, Español, Русский and Português.
+    </td>
+  </tr>
+</table>
+
+## Questions
 
 <details>
-<summary><b>Where is my data stored?</b></summary>
-
-In `%LOCALAPPDATA%\OrbitDesk`. Deleting the Orbit program folder doesn't delete your data.
+<summary><b>Do I need a separate subscription for each profile?</b></summary>
+<br>
+A profile is just a separate sign-in. Use whatever accounts and plans you already have;
+Orbit doesn't sell or change subscriptions.
 </details>
 
 <details>
-<summary><b>How do I change the language?</b></summary>
-
-Open **Settings → Language**, click the language box and pick one from the list. The language applies to the whole app.
+<summary><b>Can I use the web version instead of the desktop app?</b></summary>
+<br>
+Yes. Each profile can open either the desktop app or a browser window with its own sign-in.
+Services without a desktop app, such as Gemini, always use a browser window.
 </details>
 
 <details>
 <summary><b>How do I uninstall?</b></summary>
-
-Delete the Orbit folder. To also remove your data, delete `%LOCALAPPDATA%\OrbitDesk`.
+<br>
+Delete the Orbit folder. To remove your data as well, delete <code>%LOCALAPPDATA%\OrbitDesk</code>.
 </details>
 
 <details>
-<summary><b>Something's broken. Where do I report it?</b></summary>
-
-[Open an issue](https://github.com/Nikstro/orbit-releases/issues/new) with a short description and a screenshot.
+<summary><b>Something isn't working.</b></summary>
+<br>
+<a href="https://github.com/Nikstro/orbit-releases/issues/new">Open an issue</a> with a short
+description and, if you can, a screenshot.
 </details>
+
+<br>
+
+<sub>This repository holds release files only.</sub>
