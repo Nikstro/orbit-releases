@@ -3,7 +3,11 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Nikstro/orbit-releases/releases/latest/download/Orbit-Windows.zip"><b>Download for Windows</b></a>
+  <a href="https://github.com/Nikstro/orbit-releases/releases/latest/download/OrbitSetup.exe"><img src="docs/download.svg" alt="Download Orbit for Windows" width="460"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Nikstro/orbit-releases/releases/latest/download/Orbit-Windows.zip">Portable zip</a>
   &nbsp;·&nbsp;
   <a href="https://github.com/Nikstro/orbit-releases/releases">Release notes</a>
   &nbsp;·&nbsp;
@@ -23,6 +27,11 @@ Each account becomes a **profile**. A profile opens the real ChatGPT, Claude or 
 desktop app in its own window, with its own sign-in, so a work account, a personal account
 and a client account can all be open side by side. No switching, no signing out.
 
+Orbit is also built for teams. Share a project with your teammates and choose what they get:
+just the files, or the files **and the AI**. Shared with the AI, everyone works with the same
+AI profile and the same project context, like one shared brain, and Orbit shows how much of
+the account each person used.
+
 <p align="center">
   <img src="docs/screenshots/accounts.png" alt="Four AI profiles with their plans, limits and costs" width="92%">
 </p>
@@ -37,6 +46,15 @@ and a client account can all be open side by side. No switching, no signing out.
       Two Claude accounts, three ChatGPT accounts, any mix. Each profile has its own app
       data, so chats, sessions and settings never mix. One profile per app can use your
       normal install if you want to keep its existing history.
+    </td>
+  </tr>
+  <tr>
+    <td valign="top"><img src="docs/icons/share.svg" width="48" alt=""></td>
+    <td valign="top">
+      <b>One project, one AI, the whole team</b><br>
+      Share a project with files only, or with the AI profiles you use for it. Teammates
+      get the same profile with one click, and share codes let you hand a single profile to
+      someone without a project.
     </td>
   </tr>
   <tr>
@@ -77,12 +95,31 @@ and a client account can all be open side by side. No switching, no signing out.
 Orbit asks what you plan to use it for the first time you open it, and only shows those
 parts. You can change this at any time in **App settings**.
 
-## Team usage
+## Sharing
+
+Press **Share** in a project and pick what your teammates get:
+
+- **Files only.** Notes, files, the task board and history stay in sync. Everyone uses their own AI accounts.
+- **Files and the AI.** The AI profiles you use for the project are shared too, so the whole team
+  works with one AI and one context. Teammates see the profile under *Shared with you* and add it with one click.
+
+<p align="center">
+  <img src="docs/screenshots/share.jpg" alt="Share dialog with the choice between files only and files and the AI" width="80%">
+</p>
+
+Sign-ins are never copied between PCs. AI apps lock a sign-in to the Windows account it was
+made on, so a copy would simply log out. Each teammate signs in once in their own window.
+
+Files sync directly between your PCs with Syncthing, which Orbit sets up and verifies for you,
+or through a folder you already sync with OneDrive, Dropbox or Google Drive. Nothing goes
+through an Orbit server.
+
+### Who used how much
 
 AI providers only report one total per account. Orbit works out each person's share by
-recording how much the weekly limit went up while they had that account open. Everyone
-syncs the same project folder (OneDrive, Dropbox, Syncthing or similar) and turns on Team.
-Nothing goes through a server, and each person can stop sharing their usage at any time.
+recording how much the limit went up while they had that account open. Anything it can't
+trace to a person is shown as unknown rather than guessed, and everyone can stop sharing
+their usage at any time.
 
 <p align="center">
   <img src="docs/screenshots/team.jpg" alt="Team page showing how much of a shared Claude account each person used" width="88%">
@@ -90,8 +127,9 @@ Nothing goes through a server, and each person can stop sharing their usage at a
 
 ## Graph
 
-Notes that link to each other are drawn as a map. The *Universe* style has an optional
-orbit mode in the advanced settings, where folders circle the centre with their files around them.
+Notes that link to each other are drawn as a map, and every file stays in place and visible
+at any zoom. Turn on **orbit mode** in the graph's advanced settings and folders circle the
+project like planets, with their files around them, in both the normal and the Universe style.
 
 <p align="center">
   <img src="docs/screenshots/graph.jpg" alt="Project graph in orbit mode" width="88%">
@@ -99,15 +137,26 @@ orbit mode in the advanced settings, where folders circle the centre with their 
 
 ## Install
 
-1. [Download **Orbit-Windows.zip**](https://github.com/Nikstro/orbit-releases/releases/latest/download/Orbit-Windows.zip).
-2. Right-click the zip, choose **Extract All**, and pick a folder such as `Documents\Orbit`.
-3. Open the folder and run **Orbit.exe**.
-4. If SmartScreen shows *Windows protected your PC*, choose **More info**, then **Run anyway**.
-   The program file isn't signed with a paid certificate yet; every update it installs is signature-checked.
+1. [Download **OrbitSetup.exe**](https://github.com/Nikstro/orbit-releases/releases/latest/download/OrbitSetup.exe) and run it.
+2. Choose where Orbit goes and which shortcuts you want: desktop, Start menu, taskbar.
+3. If SmartScreen shows *Windows protected your PC*, choose **More info**, then **Run anyway**.
+   The program isn't signed with a paid certificate yet; every update it installs is signature-checked.
+
+Setup needs no administrator rights and keeps Orbit's files out of sight, so only the
+shortcut sits on your desktop. Remove Orbit any time from **Settings > Apps > Installed apps**.
+
+Prefer no installer? The [portable zip](https://github.com/Nikstro/orbit-releases/releases/latest/download/Orbit-Windows.zip)
+runs from any folder; keep Orbit.exe next to its `app` folder.
 
 **Requirements:** Windows 11 or Windows 10, 64-bit. Windows 11 on ARM works through
 x64 emulation. Windows 10 needs the Microsoft Edge WebView2 Runtime, which most PCs
 already have; Orbit links to it if it's missing.
+
+## When something doesn't work
+
+Open **App settings** and choose **Check for problems**. Orbit checks the things that
+commonly go wrong, such as a missing desktop app, a project folder on a disconnected drive,
+a sync connection blocked by a firewall, or limits it can't read, and says what to do about each.
 
 ## Updates
 
@@ -155,7 +204,9 @@ Services without a desktop app, such as Gemini, always use a browser window.
 <details>
 <summary><b>How do I uninstall?</b></summary>
 <br>
-Delete the Orbit folder. To remove your data as well, delete <code>%LOCALAPPDATA%\OrbitDesk</code>.
+Open **Settings > Apps > Installed apps**, find Orbit and choose **Uninstall**. It asks whether to
+remove your profiles and notes too. If you used the portable zip, delete its folder and, for your
+data, <code>%LOCALAPPDATA%\OrbitDesk</code>.
 </details>
 
 <details>
